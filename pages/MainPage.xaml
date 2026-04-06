@@ -1,0 +1,59 @@
+﻿<Page x:Class="ShopLeshukov.pages.MainPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:ShopLeshukov.pages"
+      xmlns:convert="clr-namespace:ShopLeshukov.converters"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="MainPage">
+    <Page.Resources>
+        <convert:ConvertCategory x:Key="ConverterCategory"/>
+    </Page.Resources>
+    
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="600"/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+        <ListView ItemsSource="{Binding Products}">
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <StackPanel>
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock>Название:  </TextBlock>
+                            <TextBlock Text="{Binding product}"></TextBlock>
+                        </StackPanel>
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock>Категория:  </TextBlock>
+                            <TextBlock Text="{Binding categoryId,Converter={StaticResource ConverterCategory}}"></TextBlock>
+                        </StackPanel>
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock>Цена:  </TextBlock>
+                            <TextBlock Text="{Binding price}"></TextBlock>
+                        </StackPanel>
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock>Кол-во:  </TextBlock>
+                            <TextBlock Text="{Binding count, UpdateSourceTrigger=PropertyChanged}"></TextBlock>
+                            
+                        </StackPanel>
+
+                        <Button DataContext="{Binding}" Click="AddBasket">Добавить в корзину</Button>
+                           
+                        
+                       
+                    </StackPanel>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+            
+        </ListView>
+        <StackPanel Grid.Column="1">
+            <Button Click="GoBasket">Корзина</Button>
+            <Button Click="EditProduct">Добавить/изменить товар</Button>
+            <Button Click="EditCategory">Добавить/изменить категорию</Button>
+            <Button Click="EditOrder">Добавить/изменить заказ</Button>
+            
+        </StackPanel>
+    </Grid>
+</Page>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="1d5deffd8aad4c58a3110739e2aa6baa" Name="Diagram1">
+        <EntityTypeShape EntityType="ShopLeshukovModel.Catalog" Width="1.5" PointX="0.75" PointY="5" IsExpanded="true" />
+        <EntityTypeShape EntityType="ShopLeshukovModel.Category" Width="1.5" PointX="1.5" PointY="8.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="ShopLeshukovModel.Histroy" Width="1.5" PointX="5.25" PointY="1.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="ShopLeshukovModel.Order" Width="1.5" PointX="3" PointY="5" IsExpanded="true" />
+        <EntityTypeShape EntityType="ShopLeshukovModel.Role" Width="1.5" PointX="0.75" PointY="1.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="ShopLeshukovModel.sysdiagrams" Width="1.5" PointX="5.75" PointY="4.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="ShopLeshukovModel.User" Width="1.5" PointX="3" PointY="1" IsExpanded="true" />
+        <AssociationConnector Association="ShopLeshukovModel.FK_Catalog_Category" ManuallyRouted="false" />
+        <AssociationConnector Association="ShopLeshukovModel.FK_Order_Catalog" ManuallyRouted="false" />
+        <AssociationConnector Association="ShopLeshukovModel.FK_Histroy_Order" ManuallyRouted="false" />
+        <AssociationConnector Association="ShopLeshukovModel.FK_Histroy_User" ManuallyRouted="false" />
+        <AssociationConnector Association="ShopLeshukovModel.FK_User_Role" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
