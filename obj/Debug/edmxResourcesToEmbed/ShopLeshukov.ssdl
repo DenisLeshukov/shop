@@ -30,9 +30,19 @@
       <PropertyRef Name="id" />
     </Key>
     <Property Name="id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
-    <Property Name="catalogId" Type="int" Nullable="false" />
     <Property Name="action" Type="nvarchar" MaxLength="50" Nullable="false" />
     <Property Name="endPrice" Type="money" Nullable="false" />
+    <Property Name="userId" Type="int" Nullable="false" />
+  </EntityType>
+  <EntityType Name="orderItem">
+    <Key>
+      <PropertyRef Name="id" />
+    </Key>
+    <Property Name="id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="orderId" Type="int" Nullable="false" />
+    <Property Name="catalogId" Type="int" Nullable="false" />
+    <Property Name="count" Type="int" Nullable="false" />
+    <Property Name="price" Type="money" Nullable="false" />
   </EntityType>
   <EntityType Name="Role">
     <Key>
@@ -97,15 +107,39 @@
       </Dependent>
     </ReferentialConstraint>
   </Association>
-  <Association Name="FK_Order_Catalog">
-    <End Role="Catalog" Type="Self.Catalog" Multiplicity="1" />
+  <Association Name="FK_Order_User">
+    <End Role="User" Type="Self.User" Multiplicity="1" />
     <End Role="Order" Type="Self.Order" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="User">
+        <PropertyRef Name="id" />
+      </Principal>
+      <Dependent Role="Order">
+        <PropertyRef Name="userId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_orderItem_Catalog">
+    <End Role="Catalog" Type="Self.Catalog" Multiplicity="1" />
+    <End Role="orderItem" Type="Self.orderItem" Multiplicity="*" />
     <ReferentialConstraint>
       <Principal Role="Catalog">
         <PropertyRef Name="id" />
       </Principal>
-      <Dependent Role="Order">
+      <Dependent Role="orderItem">
         <PropertyRef Name="catalogId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_orderItem_Order">
+    <End Role="Order" Type="Self.Order" Multiplicity="1" />
+    <End Role="orderItem" Type="Self.orderItem" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Order">
+        <PropertyRef Name="id" />
+      </Principal>
+      <Dependent Role="orderItem">
+        <PropertyRef Name="orderId" />
       </Dependent>
     </ReferentialConstraint>
   </Association>
@@ -126,6 +160,7 @@
     <EntitySet Name="Category" EntityType="Self.Category" Schema="dbo" store:Type="Tables" />
     <EntitySet Name="Histroy" EntityType="Self.Histroy" Schema="dbo" store:Type="Tables" />
     <EntitySet Name="Order" EntityType="Self.Order" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="orderItem" EntityType="Self.orderItem" Schema="dbo" store:Type="Tables" />
     <EntitySet Name="Role" EntityType="Self.Role" Schema="dbo" store:Type="Tables" />
     <EntitySet Name="sysdiagrams" EntityType="Self.sysdiagrams" Schema="dbo" store:Type="Tables" />
     <EntitySet Name="User" EntityType="Self.User" Schema="dbo" store:Type="Tables" />
@@ -141,9 +176,17 @@
       <End Role="User" EntitySet="User" />
       <End Role="Histroy" EntitySet="Histroy" />
     </AssociationSet>
-    <AssociationSet Name="FK_Order_Catalog" Association="Self.FK_Order_Catalog">
-      <End Role="Catalog" EntitySet="Catalog" />
+    <AssociationSet Name="FK_Order_User" Association="Self.FK_Order_User">
+      <End Role="User" EntitySet="User" />
       <End Role="Order" EntitySet="Order" />
+    </AssociationSet>
+    <AssociationSet Name="FK_orderItem_Catalog" Association="Self.FK_orderItem_Catalog">
+      <End Role="Catalog" EntitySet="Catalog" />
+      <End Role="orderItem" EntitySet="orderItem" />
+    </AssociationSet>
+    <AssociationSet Name="FK_orderItem_Order" Association="Self.FK_orderItem_Order">
+      <End Role="Order" EntitySet="Order" />
+      <End Role="orderItem" EntitySet="orderItem" />
     </AssociationSet>
     <AssociationSet Name="FK_User_Role" Association="Self.FK_User_Role">
       <End Role="Role" EntitySet="Role" />

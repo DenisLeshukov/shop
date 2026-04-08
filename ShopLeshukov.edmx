@@ -35,9 +35,19 @@
             <PropertyRef Name="id" />
           </Key>
           <Property Name="id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
-          <Property Name="catalogId" Type="int" Nullable="false" />
           <Property Name="action" Type="nvarchar" MaxLength="50" Nullable="false" />
           <Property Name="endPrice" Type="money" Nullable="false" />
+          <Property Name="userId" Type="int" Nullable="false" />
+        </EntityType>
+        <EntityType Name="orderItem">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="orderId" Type="int" Nullable="false" />
+          <Property Name="catalogId" Type="int" Nullable="false" />
+          <Property Name="count" Type="int" Nullable="false" />
+          <Property Name="price" Type="money" Nullable="false" />
         </EntityType>
         <EntityType Name="Role">
           <Key>
@@ -102,15 +112,39 @@
             </Dependent>
           </ReferentialConstraint>
         </Association>
-        <Association Name="FK_Order_Catalog">
-          <End Role="Catalog" Type="Self.Catalog" Multiplicity="1" />
+        <Association Name="FK_Order_User">
+          <End Role="User" Type="Self.User" Multiplicity="1" />
           <End Role="Order" Type="Self.Order" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="User">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="Order">
+              <PropertyRef Name="userId" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_orderItem_Catalog">
+          <End Role="Catalog" Type="Self.Catalog" Multiplicity="1" />
+          <End Role="orderItem" Type="Self.orderItem" Multiplicity="*" />
           <ReferentialConstraint>
             <Principal Role="Catalog">
               <PropertyRef Name="id" />
             </Principal>
-            <Dependent Role="Order">
+            <Dependent Role="orderItem">
               <PropertyRef Name="catalogId" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_orderItem_Order">
+          <End Role="Order" Type="Self.Order" Multiplicity="1" />
+          <End Role="orderItem" Type="Self.orderItem" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Order">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="orderItem">
+              <PropertyRef Name="orderId" />
             </Dependent>
           </ReferentialConstraint>
         </Association>
@@ -131,6 +165,7 @@
           <EntitySet Name="Category" EntityType="Self.Category" Schema="dbo" store:Type="Tables" />
           <EntitySet Name="Histroy" EntityType="Self.Histroy" Schema="dbo" store:Type="Tables" />
           <EntitySet Name="Order" EntityType="Self.Order" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="orderItem" EntityType="Self.orderItem" Schema="dbo" store:Type="Tables" />
           <EntitySet Name="Role" EntityType="Self.Role" Schema="dbo" store:Type="Tables" />
           <EntitySet Name="sysdiagrams" EntityType="Self.sysdiagrams" Schema="dbo" store:Type="Tables" />
           <EntitySet Name="User" EntityType="Self.User" Schema="dbo" store:Type="Tables" />
@@ -146,9 +181,17 @@
             <End Role="User" EntitySet="User" />
             <End Role="Histroy" EntitySet="Histroy" />
           </AssociationSet>
-          <AssociationSet Name="FK_Order_Catalog" Association="Self.FK_Order_Catalog">
-            <End Role="Catalog" EntitySet="Catalog" />
+          <AssociationSet Name="FK_Order_User" Association="Self.FK_Order_User">
+            <End Role="User" EntitySet="User" />
             <End Role="Order" EntitySet="Order" />
+          </AssociationSet>
+          <AssociationSet Name="FK_orderItem_Catalog" Association="Self.FK_orderItem_Catalog">
+            <End Role="Catalog" EntitySet="Catalog" />
+            <End Role="orderItem" EntitySet="orderItem" />
+          </AssociationSet>
+          <AssociationSet Name="FK_orderItem_Order" Association="Self.FK_orderItem_Order">
+            <End Role="Order" EntitySet="Order" />
+            <End Role="orderItem" EntitySet="orderItem" />
           </AssociationSet>
           <AssociationSet Name="FK_User_Role" Association="Self.FK_User_Role">
             <End Role="Role" EntitySet="Role" />
@@ -170,7 +213,7 @@
           <Property Name="price" Type="Decimal" Precision="19" Scale="4" Nullable="false" />
           <Property Name="count" Type="Int32" Nullable="false" />
           <NavigationProperty Name="Category" Relationship="Self.FK_Catalog_Category" FromRole="Catalog" ToRole="Category" />
-          <NavigationProperty Name="Order" Relationship="Self.FK_Order_Catalog" FromRole="Catalog" ToRole="Order" />
+          <NavigationProperty Name="orderItem" Relationship="Self.FK_orderItem_Catalog" FromRole="Catalog" ToRole="orderItem" />
         </EntityType>
         <EntityType Name="Category">
           <Key>
@@ -195,11 +238,24 @@
             <PropertyRef Name="id" />
           </Key>
           <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
-          <Property Name="catalogId" Type="Int32" Nullable="false" />
           <Property Name="action" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
           <Property Name="endPrice" Type="Decimal" Precision="19" Scale="4" Nullable="false" />
-          <NavigationProperty Name="Catalog" Relationship="Self.FK_Order_Catalog" FromRole="Order" ToRole="Catalog" />
+          <Property Name="userId" Type="Int32" Nullable="false" />
           <NavigationProperty Name="Histroy" Relationship="Self.FK_Histroy_Order" FromRole="Order" ToRole="Histroy" />
+          <NavigationProperty Name="User" Relationship="Self.FK_Order_User" FromRole="Order" ToRole="User" />
+          <NavigationProperty Name="orderItem" Relationship="Self.FK_orderItem_Order" FromRole="Order" ToRole="orderItem" />
+        </EntityType>
+        <EntityType Name="orderItem">
+          <Key>
+            <PropertyRef Name="id" />
+          </Key>
+          <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="orderId" Type="Int32" Nullable="false" />
+          <Property Name="catalogId" Type="Int32" Nullable="false" />
+          <Property Name="count" Type="Int32" Nullable="false" />
+          <Property Name="price" Type="Decimal" Precision="19" Scale="4" Nullable="false" />
+          <NavigationProperty Name="Catalog" Relationship="Self.FK_orderItem_Catalog" FromRole="orderItem" ToRole="Catalog" />
+          <NavigationProperty Name="Order" Relationship="Self.FK_orderItem_Order" FromRole="orderItem" ToRole="Order" />
         </EntityType>
         <EntityType Name="Role">
           <Key>
@@ -229,6 +285,7 @@
           <Property Name="password" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
           <Property Name="roleid" Type="Int32" Nullable="false" />
           <NavigationProperty Name="Histroy" Relationship="Self.FK_Histroy_User" FromRole="User" ToRole="Histroy" />
+          <NavigationProperty Name="Order" Relationship="Self.FK_Order_User" FromRole="User" ToRole="Order" />
           <NavigationProperty Name="Role" Relationship="Self.FK_User_Role" FromRole="User" ToRole="Role" />
         </EntityType>
         <Association Name="FK_Catalog_Category">
@@ -243,14 +300,14 @@
             </Dependent>
           </ReferentialConstraint>
         </Association>
-        <Association Name="FK_Order_Catalog">
+        <Association Name="FK_orderItem_Catalog">
           <End Role="Catalog" Type="Self.Catalog" Multiplicity="1" />
-          <End Role="Order" Type="Self.Order" Multiplicity="*" />
+          <End Role="orderItem" Type="Self.orderItem" Multiplicity="*" />
           <ReferentialConstraint>
             <Principal Role="Catalog">
               <PropertyRef Name="id" />
             </Principal>
-            <Dependent Role="Order">
+            <Dependent Role="orderItem">
               <PropertyRef Name="catalogId" />
             </Dependent>
           </ReferentialConstraint>
@@ -279,6 +336,30 @@
             </Dependent>
           </ReferentialConstraint>
         </Association>
+        <Association Name="FK_Order_User">
+          <End Role="User" Type="Self.User" Multiplicity="1" />
+          <End Role="Order" Type="Self.Order" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="User">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="Order">
+              <PropertyRef Name="userId" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_orderItem_Order">
+          <End Role="Order" Type="Self.Order" Multiplicity="1" />
+          <End Role="orderItem" Type="Self.orderItem" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Order">
+              <PropertyRef Name="id" />
+            </Principal>
+            <Dependent Role="orderItem">
+              <PropertyRef Name="orderId" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
         <Association Name="FK_User_Role">
           <End Role="Role" Type="Self.Role" Multiplicity="1" />
           <End Role="User" Type="Self.User" Multiplicity="*" />
@@ -296,6 +377,7 @@
           <EntitySet Name="Category" EntityType="Self.Category" />
           <EntitySet Name="Histroy" EntityType="Self.Histroy" />
           <EntitySet Name="Order" EntityType="Self.Order" />
+          <EntitySet Name="orderItem" EntityType="Self.orderItem" />
           <EntitySet Name="Role" EntityType="Self.Role" />
           <EntitySet Name="sysdiagrams" EntityType="Self.sysdiagrams" />
           <EntitySet Name="User" EntityType="Self.User" />
@@ -303,9 +385,9 @@
             <End Role="Category" EntitySet="Category" />
             <End Role="Catalog" EntitySet="Catalog" />
           </AssociationSet>
-          <AssociationSet Name="FK_Order_Catalog" Association="Self.FK_Order_Catalog">
+          <AssociationSet Name="FK_orderItem_Catalog" Association="Self.FK_orderItem_Catalog">
             <End Role="Catalog" EntitySet="Catalog" />
-            <End Role="Order" EntitySet="Order" />
+            <End Role="orderItem" EntitySet="orderItem" />
           </AssociationSet>
           <AssociationSet Name="FK_Histroy_Order" Association="Self.FK_Histroy_Order">
             <End Role="Order" EntitySet="Order" />
@@ -314,6 +396,14 @@
           <AssociationSet Name="FK_Histroy_User" Association="Self.FK_Histroy_User">
             <End Role="User" EntitySet="User" />
             <End Role="Histroy" EntitySet="Histroy" />
+          </AssociationSet>
+          <AssociationSet Name="FK_Order_User" Association="Self.FK_Order_User">
+            <End Role="User" EntitySet="User" />
+            <End Role="Order" EntitySet="Order" />
+          </AssociationSet>
+          <AssociationSet Name="FK_orderItem_Order" Association="Self.FK_orderItem_Order">
+            <End Role="Order" EntitySet="Order" />
+            <End Role="orderItem" EntitySet="orderItem" />
           </AssociationSet>
           <AssociationSet Name="FK_User_Role" Association="Self.FK_User_Role">
             <End Role="Role" EntitySet="Role" />
@@ -358,9 +448,20 @@
             <EntityTypeMapping TypeName="ShopLeshukovModel.Order">
               <MappingFragment StoreEntitySet="Order">
                 <ScalarProperty Name="id" ColumnName="id" />
-                <ScalarProperty Name="catalogId" ColumnName="catalogId" />
                 <ScalarProperty Name="action" ColumnName="action" />
                 <ScalarProperty Name="endPrice" ColumnName="endPrice" />
+                <ScalarProperty Name="userId" ColumnName="userId" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="orderItem">
+            <EntityTypeMapping TypeName="ShopLeshukovModel.orderItem">
+              <MappingFragment StoreEntitySet="orderItem">
+                <ScalarProperty Name="id" ColumnName="id" />
+                <ScalarProperty Name="orderId" ColumnName="orderId" />
+                <ScalarProperty Name="catalogId" ColumnName="catalogId" />
+                <ScalarProperty Name="count" ColumnName="count" />
+                <ScalarProperty Name="price" ColumnName="price" />
               </MappingFragment>
             </EntityTypeMapping>
           </EntitySetMapping>

@@ -9,6 +9,30 @@
       Title="AddEditCategory">
 
     <Grid>
-        
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+        <ListView MouseDoubleClick="ListView_MouseDoubleClick" SelectedItem="{Binding selectedItem}" ItemsSource="{Binding categories}">
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <StackPanel>
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock>Название:</TextBlock>
+                            <TextBlock Text="{Binding name}"></TextBlock>
+                        </StackPanel>
+                        
+                    </StackPanel>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+
+        </ListView>
+        <StackPanel Width="300" VerticalAlignment="Center" Grid.Column="1">
+            <TextBlock  FontSize="16" Margin="0 0 0 10" TextAlignment="Center">Название категории</TextBlock>
+            <TextBox Margin="0 0 0 30" Height="30" Text="{Binding item.name}"></TextBox>
+            <Button FontSize="16" Height="30" Click="AddCategory">Сохранить</Button>
+            <Button FontSize="16" Height="30" Click="Reset">Сбросить</Button>
+            <Button Height="30" FontSize="16" Click="Back">Назад</Button>
+        </StackPanel>
     </Grid>
 </Page>

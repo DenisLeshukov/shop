@@ -53,13 +53,13 @@
 
         </ListView>
         <StackPanel Grid.Column="1" Orientation="Horizontal">
-            <TextBlock>Общая стоимость:</TextBlock>
-            <TextBlock Text="{Binding EndPrice, UpdateSourceTrigger=PropertyChanged}"></TextBlock>
+            <TextBlock FontSize="16">Общая стоимость:</TextBlock>
+            <TextBlock  FontSize="16" Text="{Binding EndPrice, UpdateSourceTrigger=PropertyChanged}"></TextBlock>
             
         </StackPanel>
-        <StackPanel Grid.Column="1"  Margin="0 30 0 0" Orientation="Vertical">
-            <Button Click="goBack">Каталог</Button>
-            <Button Click="AddOrder">Оформить заказ</Button>
+        <StackPanel  Grid.Column="1"  Margin="0 50 0 0" Orientation="Vertical">
+            <Button Margin="0 0 0 20" Height="30" FontSize="16" Click="goBack">Каталог</Button>
+            <Button   Height="30" FontSize="16" Click="AddOrder">Оформить заказ</Button>
         </StackPanel>
         
 

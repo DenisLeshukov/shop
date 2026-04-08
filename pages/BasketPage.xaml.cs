@@ -21,14 +21,19 @@ namespace ShopLeshukov.pages
     /// </summary>
     public partial class BasketPage : Page
     {
+        public User user = new User();
         public decimal EndPrice { get; set; } = 0;
         public ObservableCollection<Catalog> Basket { get; set; } = new ObservableCollection<Catalog>();
-        public BasketPage(ObservableCollection<Catalog> _basket, decimal _endPrice)
+        public BasketPage(ObservableCollection<Catalog> _basket, decimal _endPrice, User _user)
         {
             InitializeComponent();
             Basket = _basket;
             EndPrice = _endPrice;
             DataContext = this;
+            if (user != null)
+            {
+                user=_user;
+            }
         }
         private void AddBasket(object sender, RoutedEventArgs e)
         {
@@ -116,26 +121,48 @@ namespace ShopLeshukov.pages
 
         private void AddOrder(object sender, RoutedEventArgs e)
         {
-            Catalog product = new Catalog();
-            foreach(var item in Basket)
+            if (user != null)
             {
-                var newItem = new Order
-                {
-                    
-                    catalogId = item.id,
-                    action = "Оформлен",
-                    endPrice = EndPrice
-                };
-                if(newItem.id == 0)
-                {
-                    DB.Context.Order.Add(newItem);
-
-                }
-
-                DB.Context.SaveChanges();
-                
-
+                var existingUser = DB.Context.User.FirstOrDefault(u => u.id == user.id);
             }
+
+
+            var order = new Order
+            {
+                action="Оформлен",
+                endPrice=EndPrice,
+                userId=user.id,
+            };
+            if(order.id == 0)
+            {
+
+                DB.Context.Order.Add(order);
+               
+            }
+            DB.Context.SaveChanges();
+            var history = new Histroy
+            {
+                userId = user.id,
+                orderId = order.id
+            };
+            DB.Context.Histroy.Add(history);
+            DB.Context.SaveChanges();
+            foreach (var item in Basket)
+            {
+                var orderItem = new orderItem
+                {
+                    orderId=order.id,
+                    catalogId=item.id,
+                    count =item.count,
+                    price=item.price,
+                };
+                if(orderItem.id == 0)
+                {
+                    DB.Context.orderItem.Add(orderItem);
+                }
+              
+            }
+            DB.Context.SaveChanges();
            
         }
     }

@@ -10,11 +10,11 @@ none
 false
 DEBUG;TRACE
 C:\Users\Leshu\source\repos\ShopLeshukov\App.xaml
-5126290334
+10900098851
 2638309319
-21-163171110
+291634270768
 18-156243359
-MainWindow.xaml;pages\AuthPage.xaml;pages\BasketPage.xaml;pages\MainPage.xaml;pages\RegPage.xaml;
+MainWindow.xaml;pages\AddEditCategory.xaml;pages\AddEditOrder.xaml;pages\AddEditProduct.xaml;pages\AddEditUser.xaml;pages\AuthPage.xaml;pages\BasketPage.xaml;pages\HistoryPage.xaml;pages\MainPage.xaml;pages\RegPage.xaml;
 
 False
 

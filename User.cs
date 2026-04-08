@@ -18,6 +18,7 @@ namespace ShopLeshukov
         public User()
         {
             this.Histroy = new HashSet<Histroy>();
+            this.Order = new HashSet<Order>();
         }
     
         public int id { get; set; }
@@ -28,6 +29,8 @@ namespace ShopLeshukov
     
         [System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Usage", "CA2227:CollectionPropertiesShouldBeReadOnly")]
         public virtual ICollection<Histroy> Histroy { get; set; }
+        [System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Usage", "CA2227:CollectionPropertiesShouldBeReadOnly")]
+        public virtual ICollection<Order> Order { get; set; }
         public virtual Role Role { get; set; }
     }
 }

@@ -15,7 +15,9 @@
         </Grid.ColumnDefinitions>
         <StackPanel Orientation="Vertical" VerticalAlignment="Center" Grid.ColumnSpan="2" HorizontalAlignment="Center">
             <TextBlock Text="Авторизация" HorizontalAlignment="Center" Margin="0 0 0 60 " FontSize="30" FontWeight="Bold"></TextBlock>
-            <TextBox Text="{Binding login}" Height="30" Margin="0 0 0 30"></TextBox>
+            <TextBlock  FontSize="16" Margin="0 0 0 10" TextAlignment="Center">Логин</TextBlock>
+            <TextBox Text="{Binding login}" Height="30" Margin="0 0 0 10"></TextBox>
+            <TextBlock  FontSize="16" Margin="0 0 0 10" TextAlignment="Center">Пароль</TextBlock>
             <TextBox Text="{Binding password}" Height="30" Margin="0 0 0 50"></TextBox>
             <Button Height="30" Click="GoReg" BorderBrush="Transparent" FontSize="12" Background="Transparent" HorizontalContentAlignment="Left" Width="100" HorizontalAlignment="Left">Регистрация</Button>
             <Button Height="30" Click="AuthUser" Width="300">Войти</Button>

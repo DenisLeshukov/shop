@@ -29,3 +29,13 @@ C:\Users\Leshu\source\repos\ShopLeshukov\obj\Debug\pages\MainPage.baml
 C:\Users\Leshu\source\repos\ShopLeshukov\obj\Debug\GeneratedInternalTypeHelper.g.cs
 C:\Users\Leshu\source\repos\ShopLeshukov\obj\Debug\pages\BasketPage.g.cs
 C:\Users\Leshu\source\repos\ShopLeshukov\obj\Debug\pages\BasketPage.baml
+C:\Users\Leshu\source\repos\ShopLeshukov\obj\Debug\pages\AddEditCategory.g.cs
+C:\Users\Leshu\source\repos\ShopLeshukov\obj\Debug\pages\AddEditOrder.g.cs
+C:\Users\Leshu\source\repos\ShopLeshukov\obj\Debug\pages\AddEditProduct.g.cs
+C:\Users\Leshu\source\repos\ShopLeshukov\obj\Debug\pages\AddEditCategory.baml
+C:\Users\Leshu\source\repos\ShopLeshukov\obj\Debug\pages\AddEditOrder.baml
+C:\Users\Leshu\source\repos\ShopLeshukov\obj\Debug\pages\AddEditProduct.baml
+C:\Users\Leshu\source\repos\ShopLeshukov\obj\Debug\pages\HistoryPage.g.cs
+C:\Users\Leshu\source\repos\ShopLeshukov\obj\Debug\pages\HistoryPage.baml
+C:\Users\Leshu\source\repos\ShopLeshukov\obj\Debug\pages\AddEditUser.g.cs
+C:\Users\Leshu\source\repos\ShopLeshukov\obj\Debug\pages\AddEditUser.baml

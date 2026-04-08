@@ -6,9 +6,55 @@
       xmlns:local="clr-namespace:ShopLeshukov.pages"
       mc:Ignorable="d" 
       d:DesignHeight="450" d:DesignWidth="800"
+         xmlns:convert="clr-namespace:ShopLeshukov.converters"
       Title="AddEditProduct">
-
+  
+    <Page.Resources>
+        <convert:ConvertCategory x:Key="ConverterCategory"/>
+    </Page.Resources>
     <Grid>
-        
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+        <ListView MouseDoubleClick="ListView_MouseDoubleClick" SelectedItem="{Binding selectedItem}" ItemsSource="{Binding Products}">
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <StackPanel>
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock>Название:</TextBlock>
+                            <TextBlock Text="{Binding product}"></TextBlock>
+                        </StackPanel>
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock>Категория:</TextBlock>
+                            <TextBlock Text="{Binding categoryId,Converter={StaticResource ConverterCategory}}"></TextBlock>
+                        </StackPanel>
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock>Цена:</TextBlock>
+                            <TextBlock Text="{Binding price}"></TextBlock>
+                        </StackPanel>
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock>Кол-во:</TextBlock>
+                            <TextBlock Text="{Binding count, UpdateSourceTrigger=PropertyChanged}"></TextBlock>
+
+                        </StackPanel>
+                    </StackPanel>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+
+        </ListView>
+        <StackPanel Width="300" VerticalAlignment="Center" Grid.Column="1">
+            <TextBlock  FontSize="16" Margin="0 0 0 10" TextAlignment="Center">Название</TextBlock>
+            <TextBox Height="30" Text="{Binding item.product}"></TextBox>
+            <TextBlock FontSize="16" Margin="0 0 0 10" TextAlignment="Center">Категория</TextBlock>
+            <ComboBox Height="30" x:Name="categoryBox" DisplayMemberPath="name" ItemsSource="{Binding categories}"></ComboBox>
+            <TextBlock FontSize="16" Margin="0 0 0 10" TextAlignment="Center">Цена</TextBlock>
+            <TextBox Height="30" Text="{Binding item.price}"></TextBox>
+            <TextBlock FontSize="16" Margin="0 0 0 10" TextAlignment="Center">Количество</TextBlock>
+            <TextBox Margin="0 0 0 30" Height="30" Text="{Binding item.count}"></TextBox>
+            <Button Height="30" FontSize="16" Click="AddProduct">Сохранить</Button>
+            <Button Height="30" FontSize="16" Click="Reset">Сбросить</Button>
+            <Button Height="30" FontSize="16" Click="Back">Назад</Button>
+        </StackPanel>
     </Grid>
 </Page>

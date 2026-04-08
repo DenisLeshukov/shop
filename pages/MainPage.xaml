@@ -48,11 +48,13 @@
             </ListView.ItemTemplate>
             
         </ListView>
-        <StackPanel Grid.Column="1">
-            <Button Click="GoBasket">Корзина</Button>
-            <Button Click="EditProduct">Добавить/изменить товар</Button>
-            <Button Click="EditCategory">Добавить/изменить категорию</Button>
-            <Button Click="EditOrder">Добавить/изменить заказ</Button>
+        <StackPanel VerticalAlignment="Center" Grid.Column="1">
+            <Button Margin="0 0 0 20" Height="30" FontSize="16" Click="GoBasket">Корзина</Button>
+            <Button Margin="0 0 0 20" Height="30" FontSize="16" Click="EditProduct">Добавить/изменить товар</Button>
+            <Button Margin="0 0 0 20" Height="30" FontSize="16" Click="EditCategory">Добавить/изменить категорию</Button>
+            <Button Margin="0 0 0 20" Height="30" FontSize="16" Click="EditOrder">Добавить/изменить заказ</Button>
+            <Button Margin="0 0 0 20" Height="30" FontSize="16" Click="History">Ваши заказы</Button>
+            <Button Margin="0 0 0 20" Height="30" FontSize="12" Click="EditUser">Добавить/изменить пользователя</Button>
             
         </StackPanel>
     </Grid>

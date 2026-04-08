@@ -86,25 +86,86 @@ namespace ShopLeshukov.pages
 
         private void GoBasket(object sender, RoutedEventArgs e)
         {
+            NavigationService.Navigate(new BasketPage(Basket,endPrice, user));
             
-            if(user.roleid == 5)
-            {
-                 NavigationService.Navigate(new BasketPage(Basket,endPrice));
-            }
            
         }
 
         private void EditProduct(object sender, RoutedEventArgs e)
         {
-            NavigationService.Navigate(new AddEditProduct());
+            if (user.roleid == 5 || user.roleid == 4)
+            {
+                NavigationService.Navigate(new AddEditProduct());
+                
+
+
+            }
+            else
+            {
+                MessageBox.Show("Вы не обладаете определнными правами");
+                return;
+            }
+               
         }
         private void EditOrder(object sender, RoutedEventArgs e)
         {
-            NavigationService.Navigate(new AddEditOrder());
+
+            if (user.roleid == 5)
+            {
+                NavigationService.Navigate(new AddEditOrder());
+                
+
+
+            }
+            else
+            {
+                MessageBox.Show("Вы не обладаете определнными правами");
+                return;
+            }
+           
+
+
+        }
+        private void EditUser(object sender, RoutedEventArgs e)
+        {
+
+            if (user.roleid == 5)
+            {
+                NavigationService.Navigate(new AddEditUser());
+               
+
+
+            }
+            else
+            {
+                MessageBox.Show("Вы не обладаете определнными правами");
+                return;
+            }
+                
+
+
         }
         private void EditCategory(object sender, RoutedEventArgs e)
         {
-            NavigationService.Navigate(new AddEditCategory());
+            if (user.roleid == 5 || user.roleid == 4)
+            {
+                NavigationService.Navigate(new AddEditCategory());
+
+            }
+            else
+            {
+                MessageBox.Show("Вы не обладаете определнными правами");
+                return;
+            }
+           
+
+        }
+        private void History(object sender, RoutedEventArgs e)
+        {
+           
+
+            NavigationService.Navigate(new HistoryPage(user));
+
         }
     }
 }

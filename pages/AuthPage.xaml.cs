@@ -50,7 +50,8 @@ namespace ShopLeshukov.pages
             {
                 MessageBox.Show("Неверный логин или пароль");return;
             }
-            NavigationService.Navigate(new MainPage(null,0,user));
+            NavigationService.Navigate(new MainPage(null,0,existUser));
+            
         }
     }
 }

@@ -73,11 +73,16 @@
     <Compile Include="Category.cs">
       <DependentUpon>ShopLeshukov.tt</DependentUpon>
     </Compile>
+    <Compile Include="converters\ConvertUserId.cs" />
     <Compile Include="converters\ConvertCategory.cs" />
+    <Compile Include="converters\RoleConvert.cs" />
     <Compile Include="Histroy.cs">
       <DependentUpon>ShopLeshukov.tt</DependentUpon>
     </Compile>
     <Compile Include="Order.cs">
+      <DependentUpon>ShopLeshukov.tt</DependentUpon>
+    </Compile>
+    <Compile Include="orderItem.cs">
       <DependentUpon>ShopLeshukov.tt</DependentUpon>
     </Compile>
     <Compile Include="pages\AddEditCategory.xaml.cs">
@@ -89,8 +94,14 @@
     <Compile Include="pages\AddEditProduct.xaml.cs">
       <DependentUpon>AddEditProduct.xaml</DependentUpon>
     </Compile>
+    <Compile Include="pages\AddEditUser.xaml.cs">
+      <DependentUpon>AddEditUser.xaml</DependentUpon>
+    </Compile>
     <Compile Include="pages\BasketPage.xaml.cs">
       <DependentUpon>BasketPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="pages\HistoryPage.xaml.cs">
+      <DependentUpon>HistoryPage.xaml</DependentUpon>
     </Compile>
     <Compile Include="pages\MainPage.xaml.cs">
       <DependentUpon>MainPage.xaml</DependentUpon>
@@ -144,11 +155,19 @@
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
     </Page>
+    <Page Include="pages\AddEditUser.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
     <Page Include="pages\AuthPage.xaml">
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
     </Page>
     <Page Include="pages\BasketPage.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="pages\HistoryPage.xaml">
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
     </Page>

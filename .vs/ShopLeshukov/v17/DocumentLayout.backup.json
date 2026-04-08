@@ -3,40 +3,76 @@
   "WorkspaceRootPath": "C:\\Users\\Leshu\\source\\repos\\ShopLeshukov\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{61F8E45E-244B-4D3F-90F2-456801AE79C0}|ShopLeshukov.csproj|c:\\users\\leshu\\source\\repos\\shopleshukov\\pages\\basketpage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
-      "RelativeMoniker": "D:0:0:{61F8E45E-244B-4D3F-90F2-456801AE79C0}|ShopLeshukov.csproj|solutionrelative:pages\\basketpage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{61F8E45E-244B-4D3F-90F2-456801AE79C0}|ShopLeshukov.csproj|c:\\users\\leshu\\source\\repos\\shopleshukov\\pages\\mainpage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "AbsoluteMoniker": "D:0:0:{61F8E45E-244B-4D3F-90F2-456801AE79C0}|ShopLeshukov.csproj|C:\\Users\\Leshu\\source\\repos\\ShopLeshukov\\pages\\mainpage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
       "RelativeMoniker": "D:0:0:{61F8E45E-244B-4D3F-90F2-456801AE79C0}|ShopLeshukov.csproj|solutionrelative:pages\\mainpage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{61F8E45E-244B-4D3F-90F2-456801AE79C0}|ShopLeshukov.csproj|c:\\users\\leshu\\source\\repos\\shopleshukov\\pages\\basketpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{61F8E45E-244B-4D3F-90F2-456801AE79C0}|ShopLeshukov.csproj|solutionrelative:pages\\basketpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{61F8E45E-244B-4D3F-90F2-456801AE79C0}|ShopLeshukov.csproj|c:\\users\\leshu\\source\\repos\\shopleshukov\\pages\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{61F8E45E-244B-4D3F-90F2-456801AE79C0}|ShopLeshukov.csproj|solutionrelative:pages\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{61F8E45E-244B-4D3F-90F2-456801AE79C0}|ShopLeshukov.csproj|C:\\Users\\Leshu\\source\\repos\\ShopLeshukov\\pages\\authpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61F8E45E-244B-4D3F-90F2-456801AE79C0}|ShopLeshukov.csproj|solutionrelative:pages\\authpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61F8E45E-244B-4D3F-90F2-456801AE79C0}|ShopLeshukov.csproj|C:\\Users\\Leshu\\source\\repos\\ShopLeshukov\\pages\\authpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{61F8E45E-244B-4D3F-90F2-456801AE79C0}|ShopLeshukov.csproj|solutionrelative:pages\\authpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61F8E45E-244B-4D3F-90F2-456801AE79C0}|ShopLeshukov.csproj|c:\\users\\leshu\\source\\repos\\shopleshukov\\pages\\historypage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61F8E45E-244B-4D3F-90F2-456801AE79C0}|ShopLeshukov.csproj|solutionrelative:pages\\historypage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61F8E45E-244B-4D3F-90F2-456801AE79C0}|ShopLeshukov.csproj|c:\\users\\leshu\\source\\repos\\shopleshukov\\pages\\historypage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{61F8E45E-244B-4D3F-90F2-456801AE79C0}|ShopLeshukov.csproj|solutionrelative:pages\\historypage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61F8E45E-244B-4D3F-90F2-456801AE79C0}|ShopLeshukov.csproj|C:\\Users\\Leshu\\source\\repos\\ShopLeshukov\\pages\\regpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{61F8E45E-244B-4D3F-90F2-456801AE79C0}|ShopLeshukov.csproj|solutionrelative:pages\\regpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61F8E45E-244B-4D3F-90F2-456801AE79C0}|ShopLeshukov.csproj|c:\\users\\leshu\\source\\repos\\shopleshukov\\pages\\addeditproduct.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{61F8E45E-244B-4D3F-90F2-456801AE79C0}|ShopLeshukov.csproj|solutionrelative:pages\\addeditproduct.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61F8E45E-244B-4D3F-90F2-456801AE79C0}|ShopLeshukov.csproj|C:\\Users\\Leshu\\source\\repos\\ShopLeshukov\\pages\\basketpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{61F8E45E-244B-4D3F-90F2-456801AE79C0}|ShopLeshukov.csproj|solutionrelative:pages\\basketpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61F8E45E-244B-4D3F-90F2-456801AE79C0}|ShopLeshukov.csproj|c:\\users\\leshu\\source\\repos\\shopleshukov\\pages\\addedituser.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{61F8E45E-244B-4D3F-90F2-456801AE79C0}|ShopLeshukov.csproj|solutionrelative:pages\\addedituser.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61F8E45E-244B-4D3F-90F2-456801AE79C0}|ShopLeshukov.csproj|c:\\users\\leshu\\source\\repos\\shopleshukov\\pages\\addeditorder.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{61F8E45E-244B-4D3F-90F2-456801AE79C0}|ShopLeshukov.csproj|solutionrelative:pages\\addeditorder.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61F8E45E-244B-4D3F-90F2-456801AE79C0}|ShopLeshukov.csproj|c:\\users\\leshu\\source\\repos\\shopleshukov\\pages\\addeditcategory.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{61F8E45E-244B-4D3F-90F2-456801AE79C0}|ShopLeshukov.csproj|solutionrelative:pages\\addeditcategory.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61F8E45E-244B-4D3F-90F2-456801AE79C0}|ShopLeshukov.csproj|c:\\users\\leshu\\source\\repos\\shopleshukov\\pages\\addeditproduct.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61F8E45E-244B-4D3F-90F2-456801AE79C0}|ShopLeshukov.csproj|solutionrelative:pages\\addeditproduct.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61F8E45E-244B-4D3F-90F2-456801AE79C0}|ShopLeshukov.csproj|c:\\users\\leshu\\source\\repos\\shopleshukov\\pages\\addedituser.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61F8E45E-244B-4D3F-90F2-456801AE79C0}|ShopLeshukov.csproj|solutionrelative:pages\\addedituser.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61F8E45E-244B-4D3F-90F2-456801AE79C0}|ShopLeshukov.csproj|c:\\users\\leshu\\source\\repos\\shopleshukov\\converters\\convertuserid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61F8E45E-244B-4D3F-90F2-456801AE79C0}|ShopLeshukov.csproj|solutionrelative:converters\\convertuserid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61F8E45E-244B-4D3F-90F2-456801AE79C0}|ShopLeshukov.csproj|C:\\Users\\Leshu\\source\\repos\\ShopLeshukov\\pages\\basketpage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{61F8E45E-244B-4D3F-90F2-456801AE79C0}|ShopLeshukov.csproj|solutionrelative:pages\\basketpage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{61F8E45E-244B-4D3F-90F2-456801AE79C0}|ShopLeshukov.csproj|c:\\users\\leshu\\source\\repos\\shopleshukov\\pages\\regpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{61F8E45E-244B-4D3F-90F2-456801AE79C0}|ShopLeshukov.csproj|solutionrelative:pages\\regpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{61F8E45E-244B-4D3F-90F2-456801AE79C0}|ShopLeshukov.csproj|c:\\users\\leshu\\source\\repos\\shopleshukov\\pages\\authpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{61F8E45E-244B-4D3F-90F2-456801AE79C0}|ShopLeshukov.csproj|solutionrelative:pages\\authpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{61F8E45E-244B-4D3F-90F2-456801AE79C0}|ShopLeshukov.csproj|c:\\users\\leshu\\source\\repos\\shopleshukov\\pages\\authpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{61F8E45E-244B-4D3F-90F2-456801AE79C0}|ShopLeshukov.csproj|solutionrelative:pages\\authpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{61F8E45E-244B-4D3F-90F2-456801AE79C0}|ShopLeshukov.csproj|c:\\users\\leshu\\source\\repos\\shopleshukov\\db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{61F8E45E-244B-4D3F-90F2-456801AE79C0}|ShopLeshukov.csproj|C:\\Users\\Leshu\\source\\repos\\ShopLeshukov\\db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{61F8E45E-244B-4D3F-90F2-456801AE79C0}|ShopLeshukov.csproj|solutionrelative:db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{61F8E45E-244B-4D3F-90F2-456801AE79C0}|ShopLeshukov.csproj|c:\\users\\leshu\\source\\repos\\shopleshukov\\pages\\regpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{61F8E45E-244B-4D3F-90F2-456801AE79C0}|ShopLeshukov.csproj|solutionrelative:pages\\regpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     }
   ],
   "DocumentGroupContainers": [
@@ -46,7 +82,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 9,
           "Children": [
             {
               "$type": "Bookmark",
@@ -54,19 +90,91 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AddEditCategory.xaml",
+              "DocumentMoniker": "C:\\Users\\Leshu\\source\\repos\\ShopLeshukov\\pages\\AddEditCategory.xaml",
+              "RelativeDocumentMoniker": "pages\\AddEditCategory.xaml",
+              "ToolTip": "C:\\Users\\Leshu\\source\\repos\\ShopLeshukov\\pages\\AddEditCategory.xaml",
+              "RelativeToolTip": "pages\\AddEditCategory.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-08T08:08:22.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AddEditOrder.xaml",
+              "DocumentMoniker": "C:\\Users\\Leshu\\source\\repos\\ShopLeshukov\\pages\\AddEditOrder.xaml",
+              "RelativeDocumentMoniker": "pages\\AddEditOrder.xaml",
+              "ToolTip": "C:\\Users\\Leshu\\source\\repos\\ShopLeshukov\\pages\\AddEditOrder.xaml",
+              "RelativeToolTip": "pages\\AddEditOrder.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-08T08:08:18.377Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AddEditUser.xaml",
+              "DocumentMoniker": "C:\\Users\\Leshu\\source\\repos\\ShopLeshukov\\pages\\AddEditUser.xaml",
+              "RelativeDocumentMoniker": "pages\\AddEditUser.xaml",
+              "ToolTip": "C:\\Users\\Leshu\\source\\repos\\ShopLeshukov\\pages\\AddEditUser.xaml",
+              "RelativeToolTip": "pages\\AddEditUser.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-08T07:29:55.992Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AddEditProduct.xaml",
+              "DocumentMoniker": "C:\\Users\\Leshu\\source\\repos\\ShopLeshukov\\pages\\AddEditProduct.xaml",
+              "RelativeDocumentMoniker": "pages\\AddEditProduct.xaml",
+              "ToolTip": "C:\\Users\\Leshu\\source\\repos\\ShopLeshukov\\pages\\AddEditProduct.xaml",
+              "RelativeToolTip": "pages\\AddEditProduct.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-07T17:37:19.275Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 3,
+              "Title": "AuthPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Leshu\\source\\repos\\ShopLeshukov\\pages\\AuthPage.xaml",
+              "RelativeDocumentMoniker": "pages\\AuthPage.xaml",
+              "ToolTip": "C:\\Users\\Leshu\\source\\repos\\ShopLeshukov\\pages\\AuthPage.xaml",
+              "RelativeToolTip": "pages\\AuthPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-06T20:25:57.973Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "MainPage.xaml",
               "DocumentMoniker": "C:\\Users\\Leshu\\source\\repos\\ShopLeshukov\\pages\\MainPage.xaml",
               "RelativeDocumentMoniker": "pages\\MainPage.xaml",
               "ToolTip": "C:\\Users\\Leshu\\source\\repos\\ShopLeshukov\\pages\\MainPage.xaml",
               "RelativeToolTip": "pages\\MainPage.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-04-06T17:53:36.179Z",
+              "WhenOpened": "2026-04-08T06:55:42.479Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 6,
+              "Title": "RegPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Leshu\\source\\repos\\ShopLeshukov\\pages\\RegPage.xaml",
+              "RelativeDocumentMoniker": "pages\\RegPage.xaml",
+              "ToolTip": "C:\\Users\\Leshu\\source\\repos\\ShopLeshukov\\pages\\RegPage.xaml",
+              "RelativeToolTip": "pages\\RegPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-06T20:25:56.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "BasketPage.xaml",
               "DocumentMoniker": "C:\\Users\\Leshu\\source\\repos\\ShopLeshukov\\pages\\BasketPage.xaml",
               "RelativeDocumentMoniker": "pages\\BasketPage.xaml",
@@ -79,38 +187,25 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "BasketPage.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\Leshu\\source\\repos\\ShopLeshukov\\pages\\BasketPage.xaml.cs",
-              "RelativeDocumentMoniker": "pages\\BasketPage.xaml.cs",
-              "ToolTip": "C:\\Users\\Leshu\\source\\repos\\ShopLeshukov\\pages\\BasketPage.xaml.cs",
-              "RelativeToolTip": "pages\\BasketPage.xaml.cs",
-              "ViewState": "AgIAAHAAAAAAAAAAAAAmwIYAAAAQAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-06T17:41:43.134Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
               "Title": "MainPage.xaml.cs",
               "DocumentMoniker": "C:\\Users\\Leshu\\source\\repos\\ShopLeshukov\\pages\\MainPage.xaml.cs",
               "RelativeDocumentMoniker": "pages\\MainPage.xaml.cs",
-              "ToolTip": "C:\\Users\\Leshu\\source\\repos\\ShopLeshukov\\pages\\MainPage.xaml.cs",
-              "RelativeToolTip": "pages\\MainPage.xaml.cs",
-              "ViewState": "AgIAADAAAAAAAAAAAAAjwCAAAAA2AAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\Leshu\\source\\repos\\ShopLeshukov\\pages\\MainPage.xaml.cs*",
+              "RelativeToolTip": "pages\\MainPage.xaml.cs*",
+              "ViewState": "AgIAAFQAAAAAAAAAAAD4v2kAAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-06T15:18:31.146Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "pages\\AuthPage.xaml.cs",
+              "DocumentIndex": 2,
+              "Title": "AuthPage.xaml.cs",
               "DocumentMoniker": "C:\\Users\\Leshu\\source\\repos\\ShopLeshukov\\pages\\AuthPage.xaml.cs",
               "RelativeDocumentMoniker": "pages\\AuthPage.xaml.cs",
               "ToolTip": "C:\\Users\\Leshu\\source\\repos\\ShopLeshukov\\pages\\AuthPage.xaml.cs",
               "RelativeToolTip": "pages\\AuthPage.xaml.cs",
-              "ViewState": "AgIAABIAAAAAAAAAAAAowDQAAAA6AAAAAAAAAA==",
+              "ViewState": "AgIAACUAAAAAAAAAAAAAwDUAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-06T14:52:40.062Z",
               "EditorCaption": ""
@@ -118,19 +213,96 @@
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "pages\\RegPage.xaml.cs",
+              "Title": "pages\\HistoryPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Leshu\\source\\repos\\ShopLeshukov\\pages\\HistoryPage.xaml.cs",
+              "RelativeDocumentMoniker": "pages\\HistoryPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Leshu\\source\\repos\\ShopLeshukov\\pages\\HistoryPage.xaml.cs",
+              "RelativeToolTip": "pages\\HistoryPage.xaml.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAIwDcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T08:11:09.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HistoryPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Leshu\\source\\repos\\ShopLeshukov\\pages\\HistoryPage.xaml",
+              "RelativeDocumentMoniker": "pages\\HistoryPage.xaml",
+              "ToolTip": "C:\\Users\\Leshu\\source\\repos\\ShopLeshukov\\pages\\HistoryPage.xaml",
+              "RelativeToolTip": "pages\\HistoryPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-08T08:10:56.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "pages\\AddEditProduct.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Leshu\\source\\repos\\ShopLeshukov\\pages\\AddEditProduct.xaml.cs",
+              "RelativeDocumentMoniker": "pages\\AddEditProduct.xaml.cs",
+              "ToolTip": "C:\\Users\\Leshu\\source\\repos\\ShopLeshukov\\pages\\AddEditProduct.xaml.cs",
+              "RelativeToolTip": "pages\\AddEditProduct.xaml.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAAwHcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T17:46:53.938Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "pages\\AddEditUser.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Leshu\\source\\repos\\ShopLeshukov\\pages\\AddEditUser.xaml.cs",
+              "RelativeDocumentMoniker": "pages\\AddEditUser.xaml.cs",
+              "ToolTip": "C:\\Users\\Leshu\\source\\repos\\ShopLeshukov\\pages\\AddEditUser.xaml.cs",
+              "RelativeToolTip": "pages\\AddEditUser.xaml.cs",
+              "ViewState": "AgIAAH4AAAAAAAAAAAArwIYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T07:34:37.993Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ConvertUserId.cs",
+              "DocumentMoniker": "C:\\Users\\Leshu\\source\\repos\\ShopLeshukov\\converters\\ConvertUserId.cs",
+              "RelativeDocumentMoniker": "converters\\ConvertUserId.cs",
+              "ToolTip": "C:\\Users\\Leshu\\source\\repos\\ShopLeshukov\\converters\\ConvertUserId.cs",
+              "RelativeToolTip": "converters\\ConvertUserId.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T19:46:45.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "BasketPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Leshu\\source\\repos\\ShopLeshukov\\pages\\BasketPage.xaml.cs",
+              "RelativeDocumentMoniker": "pages\\BasketPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Leshu\\source\\repos\\ShopLeshukov\\pages\\BasketPage.xaml.cs",
+              "RelativeToolTip": "pages\\BasketPage.xaml.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAIwJEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T17:41:43.134Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RegPage.xaml.cs",
               "DocumentMoniker": "C:\\Users\\Leshu\\source\\repos\\ShopLeshukov\\pages\\RegPage.xaml.cs",
               "RelativeDocumentMoniker": "pages\\RegPage.xaml.cs",
               "ToolTip": "C:\\Users\\Leshu\\source\\repos\\ShopLeshukov\\pages\\RegPage.xaml.cs",
               "RelativeToolTip": "pages\\RegPage.xaml.cs",
-              "ViewState": "AgIAABwAAAAAAAAAAAAuwDQAAAApAAAAAAAAAA==",
+              "ViewState": "AgIAABcAAAAAAAAAAAAmwD4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-06T14:28:36.198Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 17,
               "Title": "DB.cs",
               "DocumentMoniker": "C:\\Users\\Leshu\\source\\repos\\ShopLeshukov\\DB.cs",
               "RelativeDocumentMoniker": "DB.cs",
@@ -138,32 +310,7 @@
               "RelativeToolTip": "DB.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-06T14:24:43.572Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "RegPage.xaml",
-              "DocumentMoniker": "C:\\Users\\Leshu\\source\\repos\\ShopLeshukov\\pages\\RegPage.xaml",
-              "RelativeDocumentMoniker": "pages\\RegPage.xaml",
-              "ToolTip": "C:\\Users\\Leshu\\source\\repos\\ShopLeshukov\\pages\\RegPage.xaml",
-              "RelativeToolTip": "pages\\RegPage.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-04-06T14:11:36.749Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "AuthPage.xaml",
-              "DocumentMoniker": "C:\\Users\\Leshu\\source\\repos\\ShopLeshukov\\pages\\AuthPage.xaml",
-              "RelativeDocumentMoniker": "pages\\AuthPage.xaml",
-              "ToolTip": "C:\\Users\\Leshu\\source\\repos\\ShopLeshukov\\pages\\AuthPage.xaml",
-              "RelativeToolTip": "pages\\AuthPage.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-04-06T14:11:18.929Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-06T14:24:43.572Z"
             }
           ]
         }

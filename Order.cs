@@ -18,15 +18,18 @@ namespace ShopLeshukov
         public Order()
         {
             this.Histroy = new HashSet<Histroy>();
+            this.orderItem = new HashSet<orderItem>();
         }
     
         public int id { get; set; }
-        public int catalogId { get; set; }
         public string action { get; set; }
         public decimal endPrice { get; set; }
+        public int userId { get; set; }
     
-        public virtual Catalog Catalog { get; set; }
         [System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Usage", "CA2227:CollectionPropertiesShouldBeReadOnly")]
         public virtual ICollection<Histroy> Histroy { get; set; }
+        public virtual User User { get; set; }
+        [System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Usage", "CA2227:CollectionPropertiesShouldBeReadOnly")]
+        public virtual ICollection<orderItem> orderItem { get; set; }
     }
 }

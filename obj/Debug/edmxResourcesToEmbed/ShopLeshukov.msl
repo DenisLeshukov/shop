@@ -33,9 +33,20 @@
       <EntityTypeMapping TypeName="ShopLeshukovModel.Order">
         <MappingFragment StoreEntitySet="Order">
           <ScalarProperty Name="id" ColumnName="id" />
-          <ScalarProperty Name="catalogId" ColumnName="catalogId" />
           <ScalarProperty Name="action" ColumnName="action" />
           <ScalarProperty Name="endPrice" ColumnName="endPrice" />
+          <ScalarProperty Name="userId" ColumnName="userId" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="orderItem">
+      <EntityTypeMapping TypeName="ShopLeshukovModel.orderItem">
+        <MappingFragment StoreEntitySet="orderItem">
+          <ScalarProperty Name="id" ColumnName="id" />
+          <ScalarProperty Name="orderId" ColumnName="orderId" />
+          <ScalarProperty Name="catalogId" ColumnName="catalogId" />
+          <ScalarProperty Name="count" ColumnName="count" />
+          <ScalarProperty Name="price" ColumnName="price" />
         </MappingFragment>
       </EntityTypeMapping>
     </EntitySetMapping>
